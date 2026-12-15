@@ -6,3 +6,4 @@ django-cors-headers==4.9.0
 dj-database-url
 psycopg[binary]
 whitenoise
+gunicorn==23.0.0
